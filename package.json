@@ -1,0 +1,30 @@
+{
+  "name": "bijoy-page-fixer",
+  "version": "1.0.0",
+  "description": "Chrome extension that turns broken Bijoy/SutonnyMJ Bangla on any page into readable Unicode.",
+  "license": "MIT",
+  "author": "Md. Jehadur Rahman Emran (https://jehadurre.me)",
+  "type": "module",
+  "private": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "node scripts/build.mjs",
+    "pack": "npm run build && node scripts/pack.mjs",
+    "render:visuals": "node scripts/render-visuals.mjs"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.304",
+    "@types/jsdom": "^21.1.7",
+    "@types/node": "^22.10.2",
+    "esbuild": "^0.24.2",
+    "jsdom": "^25.0.1",
+    "puppeteer-core": "^24.2.0",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
