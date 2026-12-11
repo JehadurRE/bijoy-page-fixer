@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Bijoy Page Fixer",
+  "short_name": "Bijoy Fixer",
+  "version": "1.0.0",
+  "description": "Detect broken Bijoy/SutonnyMJ Bangla on any page and turn it into readable Unicode. One click, fully reversible.",
+  "minimum_chrome_version": "109",
+  "homepage_url": "https://jehadurre.me",
+  "permissions": ["activeTab", "contextMenus", "storage"],
+  "action": {
+    "default_title": "Bijoy Page Fixer",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["fonts/*.ttf"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

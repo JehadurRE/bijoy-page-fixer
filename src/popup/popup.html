@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bijoy Page Fixer</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <div class="mark" aria-hidden="true">অ</div>
+      <div>
+        <h1>Bijoy Page Fixer</h1>
+        <p>SutonnyMJ gibberish, turned into Unicode Bangla.</p>
+      </div>
+    </header>
+
+    <button id="action" class="action" type="button">Fix Bijoy on this page</button>
+    <p id="status" class="status" aria-live="polite">Checking this page…</p>
+
+    <label class="auto">
+      <span>
+        <span class="auto-title">Auto-fix this domain</span>
+        <span class="auto-host" id="host">—</span>
+      </span>
+      <input id="auto" type="checkbox" />
+    </label>
+
+    <section class="converter" aria-label="Bijoy and Unicode converter">
+      <div class="conv-head">
+        <span>Bijoy</span>
+        <span class="swap" aria-hidden="true">↔</span>
+        <span>Unicode</span>
+      </div>
+      <div class="cols">
+        <label class="field">
+          <span class="sr">Bijoy text</span>
+          <textarea id="bijoy" spellcheck="false">Avgvi †mvbvi evsjv</textarea>
+          <button id="copy-bijoy" class="copy" type="button">Copy</button>
+        </label>
+        <label class="field unicode">
+          <span class="sr">Unicode Bangla</span>
+          <textarea id="unicode" spellcheck="false">আমার সোনার বাংলা</textarea>
+          <button id="copy-unicode" class="copy copy-strong" type="button">Copy</button>
+        </label>
+      </div>
+    </section>
+
+    <footer>
+      <a href="https://jehadurre.me" target="_blank" rel="noreferrer">Md. Jehadur Rahman Emran</a>
+      <span>v1.0.0</span>
+    </footer>
+    <script src="popup.js"></script>
+  </body>
+</html>
